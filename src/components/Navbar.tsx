@@ -29,7 +29,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-4 sm:px-6 sm:py-3 lg:px-8">
         <a href="#home" className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl bg-white p-0.5 ring-1 ring-[#D49B2A]/70 sm:h-11 sm:w-11">
-            <Image src="/logo.webp" alt="Agarwal Confectionary" fill className="object-contain" />
+            <Image src="/logo.webp?v=20261219" alt="Agarwal Confectionary" fill className="object-contain" />
           </div>
           <div className="min-w-0 leading-tight">
             <span className="block truncate font-serif text-base font-bold tracking-tight text-[#A80010] dark:text-[#F4D078] sm:text-lg">

@@ -87,9 +87,12 @@ const RAW_PRODUCTS: Product[] = [
   { sno: 36, name: 'Toffeeman Delux', quantity: '630G', carton: 16, price: 92.0, mrp: 150.0, category: 'confectionery', brand: 'Toffeeman' },
 ];
 
+// Bump this version whenever a poster image is replaced so repeat visitors fetch the new file
+export const POSTER_ASSET_VERSION = '20261219';
+
 export const PRODUCTS: Product[] = RAW_PRODUCTS.map((p) => ({
   ...p,
-  image: POSTER_SNOS.has(p.sno) ? `/products/${p.sno}.webp` : undefined,
+  image: POSTER_SNOS.has(p.sno) ? `/products/${p.sno}.webp?v=${POSTER_ASSET_VERSION}` : undefined,
 }));
 
 export function formatINR(amount: number): string {
