@@ -89,7 +89,7 @@ const RAW_PRODUCTS: Product[] = [
 
 export const PRODUCTS: Product[] = RAW_PRODUCTS.map((p) => ({
   ...p,
-  image: POSTER_SNOS.has(p.sno) ? `/products/${p.sno}.png` : undefined,
+  image: POSTER_SNOS.has(p.sno) ? `/products/${p.sno}.webp` : undefined,
 }));
 
 export function formatINR(amount: number): string {

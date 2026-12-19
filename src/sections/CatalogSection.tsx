@@ -149,7 +149,7 @@ export const CatalogSection: React.FC = () => {
           </div>
         ) : viewMode === 'grid' ? (
           <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {filteredProducts.map((p) => {
+            {filteredProducts.map((p, idx) => {
               const qty = getCartonQty(p.sno);
               const marginPct = p.mrp > p.price ? Math.round(((p.mrp - p.price) / p.mrp) * 100) : null;
               return (
@@ -169,6 +169,7 @@ export const CatalogSection: React.FC = () => {
                         src={p.image}
                         alt={`${p.name} (${p.quantity})`}
                         fill
+                        priority={idx < 4}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                         className="object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                       />

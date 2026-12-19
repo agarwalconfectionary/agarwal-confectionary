@@ -13,7 +13,7 @@ export const FooterSection: React.FC = () => {
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
         <div className="flex items-center gap-3.5">
           <div className="relative h-12 w-12 overflow-hidden rounded-xl border border-[#D49B2A] bg-white p-1">
-            <Image src="/logo.png" alt="Agarwal Confectionary" fill className="object-contain" />
+            <Image src="/logo.webp" alt="Agarwal Confectionary" fill className="object-contain" />
           </div>
           <div>
             <p className="font-serif text-lg font-bold text-[#F4D078]">{BUSINESS_INFO.name}</p>

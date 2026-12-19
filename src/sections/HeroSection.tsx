@@ -90,7 +90,7 @@ export const HeroSection: React.FC = () => {
             <div className="flex flex-col items-center text-center">
               <div className="relative h-40 w-40 overflow-hidden rounded-3xl border-2 border-[#D49B2A]/80 bg-white p-3 shadow-md sm:h-48 sm:w-48">
                 <Image
-                  src="/logo.png"
+                  src="/logo.webp"
                   alt="Agarwal Confectionary Logo"
                   fill
                   priority
