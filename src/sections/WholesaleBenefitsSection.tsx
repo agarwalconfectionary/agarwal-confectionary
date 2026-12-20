@@ -24,8 +24,8 @@ export const WholesaleBenefitsSection: React.FC = () => {
     },
     {
       icon: Layers,
-      titleEn: '36+ Fast-Moving SKUs',
-      titleHi: '36+ तेज़ बिकने वाले प्रोडक्ट्स',
+      titleEn: '40+ Fast-Moving SKUs',
+      titleHi: '40+ तेज़ बिकने वाले प्रोडक्ट्स',
       descEn: 'One-stop stock for Toffeeman, Lotus, SiL, Dairy Krishna, Enzo, Glimmer, and New Guard.',
       descHi: 'Toffeeman, Lotus, SiL, Dairy Krishna, Enzo और Glimmer एक ही छत के नीचे।',
     },

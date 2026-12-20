@@ -21,7 +21,8 @@ export interface Product {
 
 const POSTER_SNOS = new Set([
   1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-  18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 31, 34, 35,
+  18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32,
+  35, 38, 39, 40,
 ]);
 
 export const CATEGORIES: {
@@ -64,7 +65,7 @@ const RAW_PRODUCTS: Product[] = [
   { sno: 13, name: 'Toffeeman Coconut Bite Jar', quantity: '250 Piece', carton: 15, price: 120.0, mrp: 250.0, category: 'confectionery', brand: 'Toffeeman' },
   { sno: 14, name: 'Toffeeman Symphony Jar', quantity: '250 Piece', carton: 15, price: 120.0, mrp: 250.0, category: 'confectionery', brand: 'Toffeeman' },
   { sno: 15, name: 'Lotus High 5', quantity: '48 Piece', carton: 12, price: 110.0, mrp: 240.0, category: 'confectionery', brand: 'Lotus' },
-  { sno: 16, name: 'Lotus High 5', quantity: '24 Piece', carton: 12, price: 110.0, mrp: 10.0, category: 'confectionery', brand: 'Lotus' },
+  { sno: 16, name: 'Lotus High 5', quantity: '24 Piece', carton: 12, price: 110.0, mrp: 240.0, category: 'confectionery', brand: 'Lotus' },
   { sno: 17, name: 'SiL Tomato Ketchup', quantity: '10G', carton: 400, price: 0.4, mrp: 1.0, category: 'ketchup', brand: 'SiL' },
   { sno: 18, name: 'SiL Tomato Ketchup', quantity: '90G', carton: 48, price: 9.0, mrp: 15.0, category: 'ketchup', brand: 'SiL' },
   { sno: 19, name: 'SiL Tomato Ketchup', quantity: '1.1KG', carton: 12, price: 65.0, mrp: 150.0, category: 'ketchup', brand: 'SiL' },
@@ -75,20 +76,24 @@ const RAW_PRODUCTS: Product[] = [
   { sno: 24, name: 'SiL Durum Wheat Pasta', quantity: '850G', carton: 12, price: 50.0, mrp: 99.0, category: 'noodles-pasta', brand: 'SiL' },
   { sno: 25, name: 'SiL Vermicelli Plain', quantity: '450G', carton: 48, price: 24.0, mrp: 45.0, category: 'noodles-pasta', brand: 'SiL' },
   { sno: 26, name: 'SiL Vermicelli Plain', quantity: '875G', carton: 24, price: 48.0, mrp: 85.0, category: 'noodles-pasta', brand: 'SiL' },
-  { sno: 27, name: 'Glimmer Rose Blush / Jasmine Bloom', quantity: '4 x 45G', carton: 90, price: 19.0, mrp: 40.0, category: 'home-care', brand: 'Glimmer' },
-  { sno: 28, name: 'Glimmer Rose Blush / Jasmine Bloom', quantity: '5 x 100G', carton: 28, price: 55.0, mrp: 120.0, category: 'home-care', brand: 'Glimmer' },
-  { sno: 29, name: 'Dairy Krishna Ghee', quantity: '200ML', carton: 75, price: 80.0, mrp: 135.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
-  { sno: 30, name: 'Dairy Krishna Ghee', quantity: '500ML', carton: 30, price: 196.5, mrp: 295.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
-  { sno: 31, name: 'Dairy Krishna Ghee', quantity: '1L', carton: 15, price: 390.0, mrp: 575.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
-  { sno: 32, name: 'Dairy Krishna Ghee (Tin Jar)', quantity: '5L', carton: 4, price: 1965.0, mrp: 2875.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
-  { sno: 33, name: 'Dairy Krishna Ghee', quantity: '15KG', carton: 1, price: 6225.0, mrp: 9150.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
-  { sno: 34, name: 'New Guard NEO', quantity: '500ML', carton: 12, price: 70.0, mrp: 230.0, category: 'home-care', brand: 'New Guard' },
-  { sno: 35, name: 'Toffeeman Rose Petals', quantity: '540G', carton: 16, price: 92.0, mrp: 150.0, category: 'confectionery', brand: 'Toffeeman' },
-  { sno: 36, name: 'Toffeeman Delux', quantity: '630G', carton: 16, price: 92.0, mrp: 150.0, category: 'confectionery', brand: 'Toffeeman' },
+  { sno: 27, name: 'Glimmer Rose Blush', quantity: '4 x 45G', carton: 90, price: 19.0, mrp: 40.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 28, name: 'Glimmer Rose Blush', quantity: '5 x 100G', carton: 28, price: 55.0, mrp: 120.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 29, name: 'Glimmer Jasmine Bloom', quantity: '4 x 45G', carton: 90, price: 19.0, mrp: 40.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 30, name: 'Glimmer Jasmine Bloom', quantity: '5 x 100G', carton: 28, price: 55.0, mrp: 120.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 31, name: 'Glimmer Lime Zest', quantity: '4 x 45G', carton: 90, price: 19.0, mrp: 40.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 32, name: 'Glimmer Lime Zest', quantity: '5 x 100G', carton: 28, price: 55.0, mrp: 120.0, category: 'home-care', brand: 'Glimmer' },
+  { sno: 33, name: 'Dairy Krishna Ghee', quantity: '200ML', carton: 75, price: 80.0, mrp: 135.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
+  { sno: 34, name: 'Dairy Krishna Ghee', quantity: '500ML', carton: 30, price: 196.5, mrp: 295.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
+  { sno: 35, name: 'Dairy Krishna Ghee', quantity: '1L', carton: 15, price: 390.0, mrp: 575.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
+  { sno: 36, name: 'Dairy Krishna Ghee (Tin Jar)', quantity: '5L', carton: 4, price: 1965.0, mrp: 2875.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
+  { sno: 37, name: 'Dairy Krishna Ghee', quantity: '15KG', carton: 1, price: 6225.0, mrp: 9150.0, category: 'dairy-ghee', brand: 'Dairy Krishna' },
+  { sno: 38, name: 'New Guard NEO', quantity: '500ML', carton: 12, price: 70.0, mrp: 230.0, category: 'home-care', brand: 'New Guard' },
+  { sno: 39, name: 'Toffeeman Rose Petals', quantity: '540G', carton: 16, price: 92.0, mrp: 150.0, category: 'confectionery', brand: 'Toffeeman' },
+  { sno: 40, name: 'Toffeeman Delux', quantity: '630G', carton: 16, price: 92.0, mrp: 150.0, category: 'confectionery', brand: 'Toffeeman' },
 ];
 
 // Bump this version whenever a poster image is replaced so repeat visitors fetch the new file
-export const POSTER_ASSET_VERSION = '20261220';
+export const POSTER_ASSET_VERSION = '20261220b';
 
 export const PRODUCTS: Product[] = RAW_PRODUCTS.map((p) => ({
   ...p,
