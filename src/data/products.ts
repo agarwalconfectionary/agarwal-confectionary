@@ -21,7 +21,7 @@ export interface Product {
 
 const POSTER_SNOS = new Set([
   1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,
-  18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 34, 35,
+  18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 31, 34, 35,
 ]);
 
 export const CATEGORIES: {
@@ -65,8 +65,8 @@ const RAW_PRODUCTS: Product[] = [
   { sno: 14, name: 'Toffeeman Symphony Jar', quantity: '250 Piece', carton: 15, price: 120.0, mrp: 250.0, category: 'confectionery', brand: 'Toffeeman' },
   { sno: 15, name: 'Lotus High 5', quantity: '48 Piece', carton: 12, price: 110.0, mrp: 240.0, category: 'confectionery', brand: 'Lotus' },
   { sno: 16, name: 'Lotus High 5', quantity: '24 Piece', carton: 12, price: 110.0, mrp: 10.0, category: 'confectionery', brand: 'Lotus' },
-  { sno: 17, name: 'SiL Tomato Ketchup', quantity: '90G', carton: 48, price: 9.0, mrp: 15.0, category: 'ketchup', brand: 'SiL' },
-  { sno: 18, name: 'SiL Tomato Ketchup', quantity: '10G', carton: 400, price: 0.4, mrp: 1.0, category: 'ketchup', brand: 'SiL' },
+  { sno: 17, name: 'SiL Tomato Ketchup', quantity: '10G', carton: 400, price: 0.4, mrp: 1.0, category: 'ketchup', brand: 'SiL' },
+  { sno: 18, name: 'SiL Tomato Ketchup', quantity: '90G', carton: 48, price: 9.0, mrp: 15.0, category: 'ketchup', brand: 'SiL' },
   { sno: 19, name: 'SiL Tomato Ketchup', quantity: '1.1KG', carton: 12, price: 65.0, mrp: 150.0, category: 'ketchup', brand: 'SiL' },
   { sno: 20, name: 'Enzo Detergent Powder', quantity: '85G', carton: 120, price: 6.0, mrp: 10.0, category: 'home-care', brand: 'Enzo' },
   { sno: 21, name: 'Enzo Detergent Powder', quantity: '500G', carton: 32, price: 32.5, mrp: 55.0, category: 'home-care', brand: 'Enzo' },
@@ -88,7 +88,7 @@ const RAW_PRODUCTS: Product[] = [
 ];
 
 // Bump this version whenever a poster image is replaced so repeat visitors fetch the new file
-export const POSTER_ASSET_VERSION = '20261219';
+export const POSTER_ASSET_VERSION = '20261220';
 
 export const PRODUCTS: Product[] = RAW_PRODUCTS.map((p) => ({
   ...p,
