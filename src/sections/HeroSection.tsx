@@ -23,7 +23,7 @@ export const HeroSection: React.FC = () => {
         className="pointer-events-none absolute inset-0 opacity-60"
         style={{
           background:
-            'radial-gradient(circle at 18% 20%, rgba(186,230,253,0.28), transparent 45%), radial-gradient(circle at 82% 75%, rgba(20,83,60,0.12), transparent 45%), radial-gradient(circle at 50% 10%, rgba(212,155,42,0.14), transparent 40%)',
+            'radial-gradient(circle at 18% 20%, rgba(212,155,42,0.16), transparent 45%), radial-gradient(circle at 82% 75%, rgba(168,0,16,0.10), transparent 45%)',
         }}
       />
 
