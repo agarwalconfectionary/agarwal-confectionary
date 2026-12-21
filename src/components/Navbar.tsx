@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import { Menu, Moon, ShoppingBag, Sun, X } from 'lucide-react';
+import { Menu, Moon, ShoppingBag, Snowflake, Sun, X } from 'lucide-react';
 import { useLanguage } from '@/hooks/useLanguage';
 import { useOrderCart } from '@/hooks/useOrderCart';
 import { Theme } from '@/hooks/useTheme';
@@ -10,9 +10,16 @@ import { Theme } from '@/hooks/useTheme';
 interface NavbarProps {
   theme: Theme;
   onToggleTheme: () => void;
+  snowEnabled: boolean;
+  onToggleSnow: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
+export const Navbar: React.FC<NavbarProps> = ({
+  theme,
+  onToggleTheme,
+  snowEnabled,
+  onToggleSnow,
+}) => {
   const { lang, toggleLang } = useLanguage();
   const { totalCartons, setDrawerOpen } = useOrderCart();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -61,6 +68,20 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, onToggleTheme }) => {
             className="flex h-10 items-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 text-xs font-bold text-[var(--text-primary)] transition hover:border-[#D49B2A]"
           >
             {lang === 'en' ? 'हिंदी' : 'EN'}
+          </button>
+
+          <button
+            type="button"
+            onClick={onToggleSnow}
+            aria-label="Toggle winter snow"
+            title={snowEnabled ? 'Pause snow' : 'Show snow'}
+            className={`flex h-10 w-10 items-center justify-center rounded-lg border transition ${
+              snowEnabled
+                ? 'border-[#38BDF8]/60 bg-[#38BDF8]/10 text-[#0284C7] dark:text-[#7DD3FC]'
+                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]'
+            }`}
+          >
+            <Snowflake className="h-4 w-4" />
           </button>
 
           <button
