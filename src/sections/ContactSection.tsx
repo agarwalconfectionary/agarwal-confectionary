@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Check, Copy, ExternalLink, Instagram, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Check, Clock, Copy, ExternalLink, Instagram, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS_INFO, getGeneralWhatsAppUrl } from '@/data/site';
 import { useLanguage } from '@/hooks/useLanguage';
 
@@ -69,6 +69,10 @@ export const ContactSection: React.FC = () => {
                     </a>
                   ))}
                 </div>
+                <div className="mt-3 flex items-center gap-1.5 text-xs font-semibold text-[var(--text-secondary)]">
+                  <Clock className="h-3.5 w-3.5 text-[#D49B2A]" />
+                  <span>{lang === 'hi' ? BUSINESS_INFO.hoursHi : BUSINESS_INFO.hoursEn}</span>
+                </div>
               </div>
 
               <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
@@ -104,7 +108,11 @@ export const ContactSection: React.FC = () => {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="flex h-full flex-col justify-between rounded-3xl border border-[#D49B2A]/45 bg-[#111A3B] p-7 text-white shadow-xl">
+            <div className="relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-[#D49B2A]/45 bg-[#111A3B] p-7 text-white shadow-xl">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full bg-[#A80010]/25 blur-2xl"
+              />
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#F4D078]">
                   {lang === 'hi' ? 'तुरंत रेट कन्फर्मेशन' : 'Quick Rate Confirmation'}

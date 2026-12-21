@@ -17,6 +17,26 @@ export const HeroSection: React.FC = () => {
       id="home"
       className="relative overflow-hidden border-b border-[var(--border-subtle)] py-8 sm:py-16 lg:py-20"
     >
+      {/* Subtle Christmas fairy-light dots along top */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 flex justify-around px-4 pt-1.5 opacity-80"
+      >
+        {['#A80010', '#D49B2A', '#15803D', '#38BDF8', '#A80010', '#D49B2A', '#15803D', '#38BDF8', '#A80010', '#D49B2A', '#15803D', '#38BDF8'].map(
+          (color, i) => (
+            <span
+              key={i}
+              className="h-2 w-2 animate-pulse rounded-full"
+              style={{
+                backgroundColor: color,
+                boxShadow: `0 0 8px ${color}`,
+                animationDelay: `${(i % 4) * 0.35}s`,
+                animationDuration: '2.2s',
+              }}
+            />
+          )
+        )}
+      </div>
       <div className="jaali-pattern pointer-events-none absolute inset-0" aria-hidden="true" />
       <div
         aria-hidden="true"
@@ -87,6 +107,19 @@ export const HeroSection: React.FC = () => {
 
         <div className="lg:col-span-5">
           <div className="relative rounded-3xl border border-[#D49B2A]/45 bg-[var(--bg-surface)] p-6 shadow-xl sm:p-8">
+            {/* Festive Santa Hat corner accent */}
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              className="pointer-events-none absolute -right-3 -top-4 h-14 w-14 rotate-12 drop-shadow-md sm:h-16 sm:w-16"
+            >
+              <path
+                d="M14 40 C16 18, 34 8, 52 16 C46 24, 44 32, 46 40 Z"
+                fill="#A80010"
+              />
+              <circle cx="53" cy="17" r="6" fill="#FFFFFF" />
+              <rect x="10" y="37" width="40" height="10" rx="5" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1.5" />
+            </svg>
             <div className="flex flex-col items-center text-center">
               <div className="relative h-40 w-40 overflow-hidden rounded-3xl border-2 border-[#D49B2A]/80 bg-white p-3 shadow-md sm:h-48 sm:w-48">
                 <Image

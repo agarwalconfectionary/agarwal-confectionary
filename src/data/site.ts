@@ -9,6 +9,8 @@ export const BUSINESS_INFO = {
   instagramHandle: '@agarwal.confectionary',
   instagramUrl: 'https://www.instagram.com/agarwal.confectionary/',
   mapsQueryUrl: 'https://maps.app.goo.gl/ev9ix8wkpYz3fyENA',
+  hoursEn: 'Mon – Sat: 12:00 PM – 8:00 PM',
+  hoursHi: 'सोमवार – शनिवार: दोपहर 12:00 – रात 8:00',
   priceDisclaimerEn:
     'Note: Prices are subject to change without prior notice. Please confirm the latest rates before placing your order.',
   priceDisclaimerHi:

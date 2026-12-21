@@ -73,15 +73,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={onToggleSnow}
-            aria-label="Toggle winter snow"
-            title={snowEnabled ? 'Pause snow' : 'Show snow'}
+            aria-label={snowEnabled ? 'Pause snow' : 'Show snow'}
             className={`flex h-10 w-10 items-center justify-center rounded-lg border transition ${
               snowEnabled
-                ? 'border-[#38BDF8]/60 bg-[#38BDF8]/10 text-[#0284C7] dark:text-[#7DD3FC]'
-                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)]'
+                ? 'border-[#38BDF8]/60 bg-[#38BDF8]/10 text-[#0284C7] hover:bg-[#38BDF8]/20 dark:text-[#7DD3FC]'
+                : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:border-[#D49B2A]'
             }`}
           >
-            <Snowflake className="h-4 w-4" />
+            <Snowflake className={`h-4 w-4 transition-transform duration-300 ${snowEnabled ? 'rotate-0' : 'opacity-65'}`} />
           </button>
 
           <button

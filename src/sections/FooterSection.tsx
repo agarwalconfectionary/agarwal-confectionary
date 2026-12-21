@@ -18,13 +18,19 @@ export const FooterSection: React.FC = () => {
           <div>
             <p className="font-serif text-lg font-bold text-[#F4D078]">{BUSINESS_INFO.name}</p>
             <p className="text-xs text-white/75">
-              {lang === 'hi' ? BUSINESS_INFO.addressHi : BUSINESS_INFO.address}
+              {lang === 'hi' ? BUSINESS_INFO.addressHi : BUSINESS_INFO.address} ·{' '}
+              {lang === 'hi' ? BUSINESS_INFO.hoursHi : BUSINESS_INFO.hoursEn}
             </p>
           </div>
         </div>
 
         <div className="text-xs text-white/75 sm:text-right">
-          <p>
+          <p className="font-semibold text-[#F4D078]">
+            {lang === 'hi'
+              ? '🎄 मैरी क्रिसमस और नव वर्ष की शुभकामनाएं!'
+              : '🎄 Season’s Greetings & Merry Christmas to all our partners!'}
+          </p>
+          <p className="mt-1">
             Phone: <span className="tabular-nums font-semibold text-white">9119298120</span>,{' '}
             <span className="tabular-nums font-semibold text-white">7737444495</span>
           </p>

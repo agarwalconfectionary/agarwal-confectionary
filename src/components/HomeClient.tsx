@@ -3,7 +3,6 @@
 import React, { useState } from 'react';
 import { useTheme } from '@/hooks/useTheme';
 import { Navbar } from '@/components/Navbar';
-import { FestiveBanner } from '@/components/FestiveBanner';
 import { SnowfallOverlay } from '@/components/SnowfallOverlay';
 import { FloatingActions } from '@/components/FloatingActions';
 import { OrderDrawer } from '@/components/OrderDrawer';
@@ -21,7 +20,6 @@ export const HomeClient: React.FC = () => {
   return (
     <div className="min-h-screen bg-[var(--bg-base)] text-[var(--text-primary)] transition-colors">
       <SnowfallOverlay enabled={snowEnabled} />
-      <FestiveBanner />
       <Navbar
         theme={theme}
         onToggleTheme={toggleTheme}
