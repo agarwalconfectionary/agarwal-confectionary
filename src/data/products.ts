@@ -93,7 +93,7 @@ const RAW_PRODUCTS: Product[] = [
 ];
 
 // Bump this version whenever a poster image is replaced so repeat visitors fetch the new file
-export const POSTER_ASSET_VERSION = '20261220b';
+export const POSTER_ASSET_VERSION = '20261222';
 
 export const PRODUCTS: Product[] = RAW_PRODUCTS.map((p) => ({
   ...p,
